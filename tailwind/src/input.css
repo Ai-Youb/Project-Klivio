@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-w-[320px] overflow-x-hidden bg-stark-950 font-sans text-base leading-relaxed text-white antialiased;
+    background-image:
+      linear-gradient(rgba(61, 232, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(61, 232, 255, 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  img {
+    @apply h-auto max-w-full;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-arc ring-offset-2 ring-offset-stark-950;
+  }
+}
